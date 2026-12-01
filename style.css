@@ -1,0 +1,207 @@
+body {
+  margin: 0;
+  background-color: #f5f6f8;
+  color: #17191d;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+a {
+  color: #1685e9;
+  text-decoration: none;
+}
+
+
+.menu {
+  background-color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  color: #555555;
+}
+
+.knop {
+  background-color: #1685e9;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 20px;
+}
+
+
+.home {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.home h1 {
+  font-size: 55px;
+}
+
+
+.foto {
+  width: 85%;
+  margin: 20px auto;
+}
+
+.foto img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+
+.donker {
+  background-color: #101216;
+  color: white;
+  padding: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.tekst {
+  width: 50%;
+}
+
+.donker img {
+  width: 40%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+
+.comfort {
+  background-color: #e9edf2;
+  padding: 60px;
+  text-align: center;
+}
+
+.kaarten {
+  display: flex;
+  gap: 15px;
+}
+
+.kaart {
+  background-color: white;
+  padding: 20px;
+  width: 33%;
+  border-radius: 15px;
+  text-align: left;
+}
+
+
+.verhaal {
+  background-color: white;
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.verhaal img {
+  width: 45%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+
+.bestel {
+  background-color: #15181d;
+  color: white;
+  margin: 30px;
+  padding: 40px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.wit {
+  background-color: white;
+  color: black;
+}
+
+
+.footer {
+  background-color: white;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* MEDIA QUERIES */
+
+@media screen and (max-width: 900px) {
+
+  .donker,
+  .verhaal,
+  .bestel {
+    padding: 30px;
+    gap: 20px;
+  }
+
+  .home h1 {
+    font-size: 40px;
+  }
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+  .menu {
+    flex-direction: column;
+  }
+
+  .links {
+    gap: 10px;
+    font-size: 13px;
+  }
+
+  .home h1 {
+    font-size: 35px;
+  }
+
+  .foto img {
+    height: 250px;
+  }
+
+  .donker,
+  .verhaal,
+  .bestel,
+  .kaarten,
+  .footer {
+    flex-direction: column;
+  }
+
+  .tekst,
+  .donker img,
+  .verhaal img,
+  .kaart {
+    width: 100%;
+  }
+
+  .donker img,
+  .verhaal img {
+    height: 280px;
+  }
+
+  .bestel {
+    margin: 15px;
+  }
+
+}
